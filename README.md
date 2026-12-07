@@ -55,12 +55,43 @@ VUE3页面（跨境电商）
 ## <font style="color:rgb(64, 72, 91);">系统展示</font>
 ![](b2b2c-shop.png)
 
-# 体验地址
-| 系统 | H5二维码 | APP下载 | H5 URL | PC URL |
-| --- | --- | --- | --- | --- |
-| 商城 | ![](shop-shop-h5.png) | ![](shop-shop-apk.png)  | [https://shop.bizspring.cn/shop/#](https://shop.bizspring.cn/shop/#) | [https://shop.bizspring.cn/pc/#](https://shop.bizspring.cn/pc/#) |
-| 商家 | ![](shop-merchant-h5.png) |![](shop-merchant-apk.png)  | [https://shop.bizspring.cn/merchant/#](https://shop.bizspring.cn/merchant/#) | [https://shop.bizspring.cn/biz/#](https://shop.bizspring.cn/biz/#) |
-| 管理 | [https://shop.bizspring.cn](https://shop.bizspring.cn) |  | [https://shop.bizspring.cn](https://shop.bizspring.cn) | [https://shop.bizspring.cn](https://shop.bizspring.cn) |
+| 系统 | H5 URL | PC URL|
+|--|--|--|
+|--|平台默认租户(sb2b2c 供应链商城)|--|
+| 商城 | https://default.saas.bizspring.cn | https://default.saas.bizspring.cn |
+| 经销商/批发 | https://default-dealer.saas.bizspring.cn | https://default-dealer.saas.bizspring.cn |
+| 商家 | https://default.saas.bizspring.cn/merchant/# | https://default.saas.bizspring.cn/biz/#|
+| 供应商 | https://default.saas.bizspring.cn/supplier/# | https://default.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://default.saas.bizspring.cn/tenant/# | https://default.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 香港巨龙(b2b 1688模式)|--|| 
+| 经销商/批发 | https://julong-dealer.saas.bizspring.cn | https://julong-dealer.saas.bizspring.cn || 
+| 供应商 | https://julong.saas.bizspring.cn/supplier/# | https://julong.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://julong.saas.bizspring.cn/tenant/# | https://julong.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 北京大宇(b2b2c 多店入驻商城)|--|
+| 商城 | https://dayu.saas.bizspring.cn | https://dayu.saas.bizspring.cn |
+| 商家 | https://dayu.saas.bizspring.cn/merchant/# | https://dayu.saas.bizspring.cn/biz/#|
+| 租户管理 | https://dayu.saas.bizspring.cn/tenant/# | https://dayu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 上海华生(b2c 自营商城)|--|
+| 商城 | https://huasheng.saas.bizspring.cn | https://huasheng.saas.bizspring.cn |
+| 商家 | https://huasheng.saas.bizspring.cn/merchant/# | https://huasheng.saas.bizspring.cn/biz/#|
+| 租户管理 | https://huasheng.saas.bizspring.cn/tenant/# | https://huasheng.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 杭州叁木(s2b 自营批发商城)|--|
+| 经销商/批发 | https://sanmu-dealer.saas.bizspring.cn | https://sanmu-dealer.saas.bizspring.cn |
+| 供应商 | https://sanmu.saas.bizspring.cn/supplier/# | https://sanmu.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://sanmu.saas.bizspring.cn/tenant/# | https://sanmu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 锦程(sb2b2c 供应链商城)|--|
+| 商城 | https://jincheng.saas.bizspring.cn | https://jincheng.saas.bizspring.cn |
+| 经销商/批发 | https://jincheng-dealer.saas.bizspring.cn | https://jincheng-dealer.saas.bizspring.cn |
+| 商家 | https://jincheng.saas.bizspring.cn/merchant/# | https://jincheng.saas.bizspring.cn/biz/#|
+| 供应商 | https://jincheng.saas.bizspring.cn/supplier/# | https://jincheng.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://jincheng.saas.bizspring.cn/tenant/# | https://jincheng.saas.bizspring.cn/tenant/#|
+|--|平台管理|--|
+| 商城 | https://saas.bizspring.cn/manager/ | https://saas.bizspring.cn/manager/ |
 
 
 ### 开源文档
@@ -201,11 +232,44 @@ BizSpring
 ```
 
 # 试用体验
-| 系统 | H5二维码 | APP下载 | H5 URL | PC URL |
-| --- | --- | --- | --- | --- |
-| 商城 | ![](shop-shop-h5.png) | ![](shop-shop-apk.png)  | [https://shop.bizspring.cn/shop/#](https://shop.bizspring.cn/shop/#) | [https://shop.bizspring.cn/pc/#](https://shop.bizspring.cn/pc/#) |
-| 商家 | ![](shop-merchant-h5.png) |![](shop-merchant-apk.png)  | [https://shop.bizspring.cn/merchant/#](https://shop.bizspring.cn/merchant/#) | [https://shop.bizspring.cn/biz/#](https://shop.bizspring.cn/biz/#) |
-| 管理 | [https://shop.bizspring.cn](https://shop.bizspring.cn) |  | [https://shop.bizspring.cn](https://shop.bizspring.cn) | [https://shop.bizspring.cn](https://shop.bizspring.cn) |
+
+| 系统 | H5 URL | PC URL|
+|--|--|--|
+|--|平台默认租户(sb2b2c 供应链商城)|--|
+| 商城 | https://default.saas.bizspring.cn | https://default.saas.bizspring.cn |
+| 经销商/批发 | https://default-dealer.saas.bizspring.cn | https://default-dealer.saas.bizspring.cn |
+| 商家 | https://default.saas.bizspring.cn/merchant/# | https://default.saas.bizspring.cn/biz/#|
+| 供应商 | https://default.saas.bizspring.cn/supplier/# | https://default.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://default.saas.bizspring.cn/tenant/# | https://default.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 香港巨龙(b2b 1688模式)|--|| 
+| 经销商/批发 | https://julong-dealer.saas.bizspring.cn | https://julong-dealer.saas.bizspring.cn || 
+| 供应商 | https://julong.saas.bizspring.cn/supplier/# | https://julong.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://julong.saas.bizspring.cn/tenant/# | https://julong.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 北京大宇(b2b2c 多店入驻商城)|--|
+| 商城 | https://dayu.saas.bizspring.cn | https://dayu.saas.bizspring.cn |
+| 商家 | https://dayu.saas.bizspring.cn/merchant/# | https://dayu.saas.bizspring.cn/biz/#|
+| 租户管理 | https://dayu.saas.bizspring.cn/tenant/# | https://dayu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 上海华生(b2c 自营商城)|--|
+| 商城 | https://huasheng.saas.bizspring.cn | https://huasheng.saas.bizspring.cn |
+| 商家 | https://huasheng.saas.bizspring.cn/merchant/# | https://huasheng.saas.bizspring.cn/biz/#|
+| 租户管理 | https://huasheng.saas.bizspring.cn/tenant/# | https://huasheng.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 杭州叁木(s2b 自营批发商城)|--|
+| 经销商/批发 | https://sanmu-dealer.saas.bizspring.cn | https://sanmu-dealer.saas.bizspring.cn |
+| 供应商 | https://sanmu.saas.bizspring.cn/supplier/# | https://sanmu.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://sanmu.saas.bizspring.cn/tenant/# | https://sanmu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|租户 锦程(sb2b2c 供应链商城)|--|
+| 商城 | https://jincheng.saas.bizspring.cn | https://jincheng.saas.bizspring.cn |
+| 经销商/批发 | https://jincheng-dealer.saas.bizspring.cn | https://jincheng-dealer.saas.bizspring.cn |
+| 商家 | https://jincheng.saas.bizspring.cn/merchant/# | https://jincheng.saas.bizspring.cn/biz/#|
+| 供应商 | https://jincheng.saas.bizspring.cn/supplier/# | https://jincheng.saas.bizspring.cn/supplier-pc/#|
+| 租户管理 | https://jincheng.saas.bizspring.cn/tenant/# | https://jincheng.saas.bizspring.cn/tenant/#|
+|--|平台管理|--|
+| 商城 | https://saas.bizspring.cn/manager/ | https://saas.bizspring.cn/manager/ |
 
 
 # 实施及售后
